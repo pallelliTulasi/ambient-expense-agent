@@ -1,0 +1,12 @@
+name: ambient-expense-agent
+version: 0.1.0
+acli_version: 0.5.0
+agent_directory: expense_agent
+language: python
+create_params:
+  deployment_target: none
+  is_a2a: false
+  include_data_ingestion: false
+  session_type: in_memory
+  cicd_runner: skip
+  agent_guidance_filename: README.md
